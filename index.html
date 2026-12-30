@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>Massive Attack — Mezzanine</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 28px 18px; color: #eee; background:
+      radial-gradient(ellipse at 50% 25%, #262626 0, #111 38%, #070707 78%);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    main { width: min(100%, 430px); text-align: center; }
+    .art {
+      width: min(72vw, 290px); aspect-ratio: 1; margin: 0 auto 30px;
+      display: grid; place-items: center; overflow: hidden; position: relative;
+      background: linear-gradient(145deg, #303030, #080808 70%);
+      border: 1px solid #444; box-shadow: 0 18px 65px #000b;
+    }
+    .art:before, .art:after {
+      content: ""; position: absolute; border: 1px solid #7778; border-radius: 50%;
+      width: 68%; height: 82%; transform: rotate(24deg);
+    }
+    .art:after { width: 48%; height: 95%; transform: rotate(-24deg); }
+    .mark { position: relative; z-index: 1; color: #c9c9c9; font-size: 11px;
+      letter-spacing: .34em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(30px, 8vw, 42px); letter-spacing: .18em;
+      font-weight: 500; }
+    .artist { margin: 12px 0 30px; color: #aaa; letter-spacing: .2em;
+      font-size: 12px; text-transform: uppercase; }
+    .buttons { display: grid; gap: 12px; }
+    a {
+      display: block; padding: 17px 20px; color: #eee; text-decoration: none;
+      border: 1px solid #555; background: #171717; letter-spacing: .08em;
+      font-size: 13px; transition: background .2s, border-color .2s;
+    }
+    a:hover, a:focus { background: #292929; border-color: #aaa; }
+    .note { margin-top: 24px; color: #777; font-size: 11px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="art" role="img" aria-label="Минималистичная тёмная графика обложки">
+      <span class="mark">Massive Attack · 1998</span>
+    </div>
+    <h1>MEZZANINE</h1>
+    <p class="artist">Massive Attack</p>
+    <nav class="buttons" aria-label="Слушать альбом">
+      <a href="https://vk.ru/music?z=audio_playlist-2000943726_1943726/f2013731b27ad7a9d9" target="_blank" rel="noopener">ОТКРЫТЬ В VK МУЗЫКЕ ↗</a>
+      <a href="https://music.yandex.ru/album/35627" target="_blank" rel="noopener">ОТКРЫТЬ В ЯНДЕКС МУЗЫКЕ ↗</a>
+    </nav>
+    <p class="note">Выбери музыкальный сервис. Доступность воспроизведения зависит от сервиса и региона.</p>
+  </main>
+</body>
+</html>
